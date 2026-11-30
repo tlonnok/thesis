@@ -1,0 +1,41 @@
+# Data, features and model artifacts live on Google Drive, not in git
+datasets/
+data/
+output/
+outputs/
+*.npy
+*.npz
+*.pkl
+*.pt
+*.safetensors
+*.ckpt
+
+# Generated renders (commit hand-picked figures into figures/ instead)
+*.png
+*.jpg
+*.jpeg
+*.webp
+!figures/**
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets
+.env
+*.token
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dropbox
+.dropbox
+.dropbox.attr
+*conflicted copy*
