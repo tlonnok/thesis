@@ -8,7 +8,8 @@ and interpolation in SDXL.
 
 ```
 notebooks/
-  sdxl_ipa_plus_pca.ipynb   main experiment notebook (run in Colab)
+  sdxl_ipa_plus_pca.ipynb   main experiment notebook, PCA decomposition (run in Colab)
+  sdxl_ipa_plus_ica.ipynb   same experiments with ICA (PCA reduction + FastICA rotation)
 figures/                    hand-picked figures for the thesis (optional)
 ```
 
