@@ -10,6 +10,7 @@ and interpolation in SDXL.
 notebooks/
   sdxl_ipa_plus_pca.ipynb   main experiment notebook, PCA decomposition (run in Colab)
   sdxl_ipa_plus_ica.ipynb   same experiments with ICA (PCA reduction + FastICA rotation)
+  sdxl_ipa_plus_pca_search.ipynb   new variations by sampling a density model in image-PCA space
 figures/                    hand-picked figures for the thesis (optional)
 ```
 
